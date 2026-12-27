@@ -269,3 +269,4 @@ details p{font-size:15px;margin-right:12px}
 :root{scroll-behavior:auto}
 *,*:before,*:after{transition:none!important}
 }
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
