@@ -270,3 +270,29 @@ details p{font-size:15px;margin-right:12px}
 *,*:before,*:after{transition:none!important}
 }
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* Android release */
+.install,.sample{width:fit-content;white-space:nowrap}
+.sample,.facts{display:flex;align-items:center}
+.sample{font-size:15px;font-weight:700;gap:7px;padding-block:10px}
+.sample svg{color:var(--mint)}
+.facts{gap:12px;flex-wrap:wrap}
+.facts .info{padding:4px 0;gap:5px;font-size:13px}
+.facts svg{width:16px}
+#plans .install{margin-top:24px}
+@media(hover:hover){.sample:hover{color:var(--mint)}}
+@media(max-width:1120px){.sample{font-size:14px}.facts{gap:6px 12px}}
+@media(max-width:910px){.facts{justify-content:center}.actions{flex-wrap:wrap}}
+@media(max-width:600px){
+ .actions{gap:9px 15px;margin:20px 0 11px}
+ .actions .install{padding-inline:14px}
+ .sample{font-size:13px;gap:4px}
+ .facts .info{font-size:12px}.facts{gap:4px 12px}
+ .facts .fine{max-width:60%;text-align:left;line-height:1.45}
+}
+@media(max-width:380px){
+ .sample,.actions .install{font-size:12px}
+ .actions{gap:4px 10px}
+ .actions .install{padding-inline:11px}
+ .actions svg{width:15px}
+}

@@ -206,3 +206,25 @@ video{max-height:90dvh;max-width:min(90vw,1240px)}
   .actions{gap:14px;font-size:12px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Android release */
+.install{white-space:nowrap}
+nav .app-link{display:flex;border-color:transparent;color:#07221c;background:var(--mint)}
+.app-link svg{transform:none}
+.short-label{display:none}
+.copy .features-link{display:inline-flex;font-weight:700;font-size:15px;gap:6px;padding-block:10px}
+.copy small{display:block}
+@media(hover:hover){
+ nav .app-link:hover{color:#07221c;background:#9bffdf}
+ .end-actions .share:hover{color:var(--mint)}
+}
+@media(max-width:720px){
+ .short-label{display:inline}.wide-label{display:none}
+ .end-actions{gap:8px 18px}
+ .end-actions .install{width:100%;max-width:380px}
+ .end-actions .replay{padding:8px 0}
+}
+@media(max-width:385px){
+ nav .app-link{display:flex;gap:4px;padding:8px}
+ nav{gap:5px}
+}
